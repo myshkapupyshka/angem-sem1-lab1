@@ -1,0 +1,7 @@
+*.o
+*.d
+geometry
+test_runner
+*.pgm
+core
+core.*
